@@ -3,10 +3,7 @@
 这是一个可扩展的笔记软件仓库：
 
 - **研迹 App**（`web/`）：多笔记本、学习笔记、问题记录、本地保存，可打包 Windows 桌面版
-- **手眼标定资料**（`docs/`）：作为初始种子内容导入 App
-- **github-ship MCP**（`mcp/github-ship`）：用 `GH_TOKEN` 创建 GitHub 仓库并推送
-
-在线预览（发布后）：https://hand-eye-notes.apps.grok.bot/
+- **学习资料**（`docs/`）：手眼标定和工业视觉路线，作为初始种子内容导入 App
 
 ---
 
@@ -50,9 +47,3 @@ npm run dist:win
 | [docs/06-标定板与ArUco选型.md](docs/06-标定板与ArUco选型.md) | 标定板与字典 |
 | [docs/07-实操流程与常见问题.md](docs/07-实操流程与常见问题.md) | 实操与 FAQ |
 | [docs/v00-工业视觉路线总览.md](docs/v00-工业视觉路线总览.md) | 从零到工业现场的学习路线 |
-
----
-
-## GitHub Ship MCP
-
-见 [mcp/github-ship/README.md](mcp/github-ship/README.md) 与 [docs/启用-github-ship-MCP.md](docs/启用-github-ship-MCP.md)。
