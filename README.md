@@ -1,29 +1,24 @@
-# 研迹 · 学习与项目笔记
+# 研迹 · 本地笔记软件
 
-这是一个可扩展的笔记软件仓库：
+Windows 桌面笔记应用（Electron）。多笔记本、学习本 / 问题本、Markdown 编辑与本地自动保存。
 
-- **研迹 App**（`web/`）：多笔记本、学习本 / 问题本、本地保存，可打包 Windows 桌面版
-- **学习资料**（`docs/`）：仅保存在本机，不上传 GitHub；本地有内容时首次启动会作为种子导入 App
+学习资料放在本机 `docs/`（不上传 GitHub）；本地有 md 时，首次启动会作为种子导入。
 
 ---
 
-## 快速开始（笔记软件）
+## 本地开发（桌面窗口）
 
-```bash
+```bat
 cd web
 npm install
-npm run dev
+npm run dev:desktop
 ```
 
-打开 `http://127.0.0.1:3847`
+会启动 Vite，并自动打开研迹桌面窗口（无需浏览器）。
 
-本地若存在 `docs/*.md`，首次启动会导入对应学习本；已有本地笔记不会被覆盖。你也可以：
+---
 
-- 新建其他主题笔记本
-- 用「问题本」记下项目踩坑
-- 导出单篇 Markdown
-
-### Windows 桌面安装包
+## 打包 Windows 安装包 / 免安装 exe
 
 ```bat
 cd web
@@ -31,4 +26,12 @@ npm install
 npm run dist:win
 ```
 
-产物在 `web\release\`。每次打包会先清空该目录；安装包会在安装开始时静默清理旧版本，并提供 `uninstall.exe`。
+产物在 `web\release\`：
+
+- `研迹-*-Setup.exe`：NSIS 安装包（桌面快捷方式；安装开始会静默清理旧版；目录内有 `uninstall.exe`）
+- `研迹-*-portable.exe`：便携版
+- `研迹-*-win-x64.zip`：免安装压缩包
+
+每次 `dist:win` 会先清空 `web\release`，再重新生成。
+
+装好或解压后，双击「研迹」即可本地使用。
