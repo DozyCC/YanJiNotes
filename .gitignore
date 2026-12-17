@@ -1,8 +1,12 @@
-web/dist/
-web/node_modules/
-web/release/
+# Build / deps
+app/dist/
+app/node_modules/
+app/release/
 
-# Personal study notes stay local; do not publish to GitHub.
+# Personal study notes stay local
 docs/*.md
 !docs/.gitkeep
-web/public/content/
+
+# Leftover path after rename (safe to delete locally when unlocked)
+/web/
+
