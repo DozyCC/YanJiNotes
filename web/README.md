@@ -1,18 +1,10 @@
 # 研迹桌面端源码
 
-本目录是 Electron 桌面应用的源码与打包配置，不是独立网页产品。
-
-## 开发（桌面窗口）
+给开发者改界面、打包用。普通用户请到仓库 [Releases](https://github.com/DozyCC/YanJiNotes/releases/latest) 下载安装包。
 
 ```bat
 npm install
-npm run dev
-```
-
-## 打包 exe
-
-```bat
 npm run dist:win
 ```
 
-输出到本机 `release/`（已 gitignore，不上传仓库）。
+产物输出到本机 `release/`（不提交进 Git）。

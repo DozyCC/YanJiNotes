@@ -1,28 +1,21 @@
-# 研迹 · Windows 桌面笔记
+# 研迹
 
-本地 Electron 应用（不是网页站点）。学习本 / 问题本、Markdown 编辑、本机自动保存。
+Windows 桌面笔记软件。下载安装包或压缩包后即可使用，无需 Node、无需浏览器。
 
-`web/` 是桌面端源码目录（界面 + Electron），打包后得到 exe。学习资料放在本机 `docs/`（不上传 GitHub）。
+## 下载安装
 
----
+打开 [Releases](https://github.com/DozyCC/YanJiNotes/releases/latest)，按需下载：
 
-## 开发：直接打开桌面窗口
+| 文件 | 用法 |
+|------|------|
+| `研迹-*-win-x64.exe` | 安装包，装完从开始菜单 / 桌面快捷方式打开 |
+| `研迹-*-win-x64.zip` | 解压后双击其中的 `研迹.exe` |
 
-根目录双击 `启动研迹-开发.bat`，或：
-
-```bat
-cd web
-npm install
-npm run dev
-```
-
-会打开「研迹」桌面窗口，无需浏览器。
+笔记保存在本机。学习资料可放在本机 `docs/`（不上传仓库）；有内容时首次启动会作为种子导入。
 
 ---
 
-## 打包 exe
-
-根目录双击 `打包研迹.bat`，或：
+## 开发者（改代码 / 重新打包）
 
 ```bat
 cd web
@@ -30,12 +23,4 @@ npm install
 npm run dist:win
 ```
 
-产物在 **本机** `web\release\`（不提交到 GitHub，体积大）：
-
-| 文件 | 说明 |
-|------|------|
-| `研迹-*-Setup.exe` | 安装包（快捷方式 + `uninstall.exe`） |
-| `研迹-*-portable.exe` | 便携版，双击即用 |
-| `研迹-*-win-x64.zip` | 免安装压缩包 |
-
-装好或解压后，日常使用只需要双击 exe / 快捷方式。
+产物在本机 `web\release\`。
