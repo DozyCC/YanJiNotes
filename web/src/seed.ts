@@ -40,12 +40,9 @@ const NOTEBOOK_SEEDS: NotebookSeed[] = [
   },
 ]
 
-function docBody(file: string) {
+function docBody(file: string): string | null {
   const entry = Object.entries(rawByPath).find(([path]) => path.endsWith(`/${file}`))
-  if (!entry) {
-    throw new Error(`缺少文档：${file}`)
-  }
-  return entry[1]
+  return entry?.[1] ?? null
 }
 
 export async function buildSeedDatabase(): Promise<NotesDatabase> {
@@ -66,12 +63,15 @@ export async function buildSeedDatabase(): Promise<NotesDatabase> {
 
     const base = Date.now()
     group.docs.forEach((doc, index) => {
+      const content = docBody(doc.file)
+      // Local-only docs may be absent in clones / GitHub builds.
+      if (content === null) return
       const stamp = new Date(base - index * 1000).toISOString()
       notes.push({
         id: createId('note'),
         notebookId,
         title: doc.title,
-        content: docBody(doc.file),
+        content,
         kind: 'learning',
         tags: [group.tag, doc.subtitle],
         createdAt: stamp,

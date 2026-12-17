@@ -1,2 +1,8 @@
 web/dist/
 web/node_modules/
+web/release/
+
+# Personal study notes stay local; do not publish to GitHub.
+docs/*.md
+!docs/.gitkeep
+web/public/content/

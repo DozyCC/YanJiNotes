@@ -5,6 +5,7 @@ export type DocMeta = {
   subtitle: string
 }
 
+/** Optional local-only seed catalog. Missing files are skipped at seed time. */
 export const HAND_EYE_DOCS: DocMeta[] = [
   {
     id: 'overview',
